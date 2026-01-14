@@ -1,0 +1,7 @@
+project_id = "njnzwkpkegkrqdvoviqm"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.resume-notification]
+verify_jwt = false

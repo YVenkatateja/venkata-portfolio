@@ -1,0 +1,15 @@
+{
+  "name": "Venkata Teja Y",
+  "short_name": "VTY",
+  "start_url": "/venkata-portfolio/",
+  "display": "standalone",
+  "background_color": "#6D5DF6",
+  "theme_color": "#6D5DF6",
+  "icons": [
+    {
+      "src": "/venkata-portfolio/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}
